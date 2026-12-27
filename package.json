@@ -1,0 +1,23 @@
+{
+  "name": "medical-report-explainer",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "node --test \"tests/unit/*.test.js\"",
+    "test:e2e": "playwright test",
+    "test:ai": "node --env-file-if-exists=.env tests/ai/run.js",
+    "test:ai:dry": "node tests/ai/run.js --dry"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "pdfjs-dist": "3.11.174"
+  }
+}

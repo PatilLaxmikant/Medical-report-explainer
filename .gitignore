@@ -1,0 +1,9 @@
+node_modules/
+test-results/
+playwright-report/
+tests/ai/output/
+.env
+dist/
+.vercel/
+
+.vercel
